@@ -21,18 +21,18 @@ Successfully implemented and tested secure authentication APIs using **Postman**
 ## 📸 Screenshots
 
 ### Register User
-![Register User](screenshots/register.png)
+<img width="1204" height="1306" alt="Dharshini User Registration" src="https://github.com/user-attachments/assets/f32d236b-c883-4c7d-abcd-ffc1adbdeed0" />
 
 ### Login User
-![Login User](screenshots/login.png)
+<img width="1397" height="1126" alt="Dharshini’s API Login" src="https://github.com/user-attachments/assets/6dbb59aa-d18b-40c1-8d20-6e5ebe3f041f" />
 
 ### Get Profile
-![Get Profile](screenshots/profile.png)
+<img width="1204" height="1306" alt="Dharshini API Profile" src="https://github.com/user-attachments/assets/e67c80f0-8d9f-49bc-baec-e06b817e427a" />
 
 ### Logout User
 ![Logout User](screenshots/logout.png)
 
 ### MongoDB Atlas
-![MongoDB Atlas]<img width="2172" height="724" alt="Database Users Dashboard" src="https://github.com/user-attachments/assets/3517e166-0644-444c-9892-81d3151799ae" />
+<img width="2172" height="724" alt="Database Users Dashboard" src="https://github.com/user-attachments/assets/3517e166-0644-444c-9892-81d3151799ae" />
 
 
