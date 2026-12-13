@@ -33,7 +33,6 @@ Successfully implemented and tested secure authentication APIs using **Postman**
 ![Logout User](screenshots/logout.png)
 
 ### MongoDB Atlas
-![MongoDB Atlas](<img width="2172" height="724" alt="Database Users Dashboard" src="https://github.com/user-attachments/assets/fd73afc4-5d24-4604-b9f6-54717909a9c0" />
-)
+![MongoDB Atlas]<img width="2172" height="724" alt="Database Users Dashboard" src="https://github.com/user-attachments/assets/3517e166-0644-444c-9892-81d3151799ae" />
 
 
